@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lindero. Que no falte nadie</title>
+<meta name="description" content="Lindero cuida el borde de la selva amazónica con los pueblos que viven ahí. Elegís cuántos kilómetros.">
+<meta name="theme-color" content="#c9d94a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lindero. Que no falte nadie">
+<meta property="og:description" content="Cuidar el borde de la selva amazónica con los pueblos que viven ahí.">
+<meta property="og:url" content="https://nahuelmosse.github.io/lindero/">
+<meta property="og:image" content="https://nahuelmosse.github.io/lindero/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="assets/bowlby-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/potoo.webp" as="image">
+<link rel="stylesheet" href="lindero.css">
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="#portada" aria-label="Lindero, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M2 46V12h20v10h9v7l15 15v2z"/></svg>Lindero</a>
+  <nav aria-label="Secciones"><a href="#lugar">Dónde</a><a href="#trabajo">Qué hacemos</a><a href="#lluvia">Por qué</a></nav>
+  <a class="ask" href="#sumate">Cuidar un kilómetro</a>
+</header>
+
+<main>
+<section class="cover" id="portada" data-ink="#24301a">
+  <h1 aria-label="Que no falte nadie"><span class="l1" aria-hidden="true">Que no falte</span><span class="l2" aria-hidden="true">nadie</span></h1>
+  <div class="animals" aria-hidden="true"></div>
+  <div class="intro">
+    <p>Lindero cuida el borde de la selva amazónica, por donde entran a talar, junto a los pueblos que viven ahí.</p>
+    <a class="cta" href="#sumate">Cuidar un kilómetro</a>
+  </div>
+  <div class="fact" aria-live="polite"></div>
+  <div class="faces" role="group" aria-label="Quiénes viven en la selva"></div>
+</section>
+
+<section class="place" id="lugar" data-ink="#ffffff">
+  <div class="peek" aria-hidden="true"><img class="squirrel" src="assets/squirrel.webp" width="835" height="900" alt=""></div>
+  <div class="views" role="img" aria-label="Fotos satelitales del mismo lugar de Rondônia entre 1985 y 2026: los campos avanzan y se frenan en el límite de la tierra indígena"><div class="map"><b>Tierra de los<br>Uru-Eu-Wau-Wau</b></div></div>
+  <output class="year" for="years">1985</output>
+  <div class="says">
+    <h2>Donde alguien cuida, la selva sigue.</h2>
+    <p>Rondônia, Brasil. Adentro de la tierra de los <span class="together">Uru-Eu-Wau-Wau</span> queda en pie el 95&nbsp;% de la selva. Afuera, el&nbsp;25&nbsp;%.</p>
+    <label for="years">Mové los años</label>
+    <input id="years" type="range" min="0" max="8" step="0.01" value="0">
+  </div>
+</section>
+
+<section class="work" id="trabajo" data-ink="#ffd9b0">
+  <div class="peek" aria-hidden="true"><img class="capuchin" src="assets/capuchin.webp" width="605" height="723" alt=""></div>
+  <div class="photo">
+    <picture><source media="(max-width:899px) and (min-height:501px)" srcset="assets/brigade-small.webp" width="1200" height="1254"><img src="assets/brigade.webp" width="2400" height="1602" alt="Cuatro brigadistas con casco, antiparras y herramientas, delante del humo de un incendio" loading="lazy"></picture>
+    <h2><span>Cuidar es</span> <span>un trabajo</span></h2>
+  </div>
+  <div class="floor" data-ink="#1a2166" data-ground="#ffd9b0">
+    <p class="pays">Esto paga tu aporte</p>
+    <dl>
+      <div><dt>Recorrer</dt><dd>Nafta, comida y botas para las familias que caminan y navegan su límite.</dd></div>
+      <div><dt>Mirar de arriba</dt><dd>Un satélite avisa cuando aparece un claro. Un dron va a ver qué pasó.</dd></div>
+      <div><dt>Denunciar</dt><dd>Un abogado lleva la foto, la fecha y el lugar a la justicia, y sigue el caso.</dd></div>
+    </dl>
+    <small>Brigadistas de Prevfogo en Rondônia, agosto de 2024.</small>
+  </div>
+</section>
+
+<section class="rain" id="lluvia" data-ink="#ffffff">
+  <div class="flight" aria-hidden="true"><img src="assets/macaw.webp" width="900" height="630" alt=""></div>
+  <video muted loop playsinline preload="none" poster="assets/mist.jpg" aria-hidden="true"></video>
+  <canvas aria-hidden="true"></canvas>
+  <h2>Sin selva llueve menos</h2>
+  <p>Cerca de una de cada cinco gotas que caen en la cuenca del Plata viene del Amazonas. Es el agua del Paraná, de las cosechas y de tu canilla.</p>
+</section>
+
+<section class="join" id="sumate" data-ink="#3d1410">
+  <h2>¿Cuántos kilómetros cuidás?</h2>
+  <output class="count" for="km"><b>12</b><i>km</i></output>
+  <div class="group" aria-hidden="true"></div>
+  <form class="floor">
+    <div class="ruler"><label for="km">Kilómetros de borde</label><input id="km" type="range" min="1" max="60" value="12"></div>
+    <div class="bill"><p class="price"><b></b> por mes. Lo cambiás o lo cortás cuando quieras.</p><p class="thanks" role="status"></p></div>
+    <button class="cta" type="submit">Cuidar 12 km</button>
+  </form>
+</section>
+</main>
+
+<footer data-ink="#e9f0c4">
+  <div class="closing">
+    <h2>Lindero es inventada. El lugar es real.</h2>
+    <p>Esta página es una demostración y no cobra nada. Si querés ayudar en ese borde, estas organizaciones trabajan ahí:</p>
+    <ul>
+      <li><a href="https://kaninde.org.br/">Kanindé</a> acompaña a los Uru-Eu-Wau-Wau desde Porto Velho.</li>
+      <li><a href="https://apiboficial.org/">APIB</a> reúne a los pueblos indígenas de Brasil.</li>
+      <li><a href="https://www.socioambiental.org/">Instituto Socioambiental</a> documenta y defiende estas tierras.</li>
+    </ul>
+    <img src="assets/hoatzin.webp" width="828" height="1114" alt="" loading="lazy">
+  </div>
+  <details>
+    <summary>Fuentes y fotos</summary>
+    <p>Lluvia: <a href="https://www.pnnl.gov/publications/investigating-land-surface-effects-moisture-transport-over-south-america-moisture">Yang y Dominguez, 2019</a>, estiman que cerca del 20 % de la precipitación de la cuenca del Plata viene de la evapotranspiración del Amazonas.</p>
+    <p>Satélite: Landsat 5, 8 y 9 (USGS/NASA), entre junio y agosto de cada año, con el brillo ajustado para poder compararlos. Los porcentajes de selva son una estimación propia sobre esas imágenes y no reemplazan a los datos oficiales del <a href="https://terrabrasilis.dpi.inpe.br/">INPE</a>.</p>
+    <p>Animales, recortados y con el color ajustado, de distintos lugares de la Amazonia: <span id="credits"></span></p>
+    <p>Brigadistas: <a href="https://commons.wikimedia.org/wiki/File:Flona_Jacund%C3%A1,_RO_(54006747879).jpg">Mayangdi Inzaulgarat/Ibama</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.es">CC BY-SA 2.0</a>, encuadrada para cada pantalla. No trabajan para Lindero. Video del río Jari: João Carlos Oliveira da Silva, en Pexels.</p>
+  </details>
+</footer>
+<script type="module" src="lindero.js"></script>
+</body>
+</html>
